@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FlowBoard
 
-## Getting Started
+Modern proje ve gorev yonetim uygulamasi. Kanban panolari ile gorevlerinizi surukle-birak yontemiyle kolayca organize edin.
 
-First, run the development server:
+## Ozellikler
+
+- **Kanban Panosu** - Surukle-birak ile gorev yonetimi
+- **Proje Yonetimi** - Birden fazla proje ve pano olusturma
+- **Gorev Detaylari** - Oncelik, etiket, atama ve tarih yonetimi
+- **Gosterge Paneli** - Projelerin ozet gorunumu ve istatistikler
+- **Karanlik Mod** - Acik ve koyu tema destegi
+- **Komut Paleti** - Hizli erisim icin klavye kisayollari (Cmd+K)
+- **Filtreleme ve Siralama** - Gorevleri oncelik, atanan kisi veya etikete gore filtreleme
+- **Yerel Depolama** - Veriler tarayicida guvenle saklanir
+- **Duyarli Tasarim** - Masaustu ve mobil uyumlu arayuz
+
+## Kurulum
 
 ```bash
+# Bagimliliklari yukleyin
+npm install
+
+# Gelistirme sunucusunu baslatin
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Uretim derlemesi
+npm run build
+
+# Uretim sunucusunu baslatin
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Tarayicinizda [http://localhost:3000](http://localhost:3000) adresini acin.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Teknoloji Yigini
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Next.js 16** - React framework
+- **React 19** - Kullanici arayuzu
+- **TypeScript** - Tip guvenligi
+- **Tailwind CSS 4** - Stil yonetimi
+- **Zustand** - Durum yonetimi
+- **Framer Motion** - Animasyonlar
+- **@hello-pangea/dnd** - Surukle-birak
+- **Recharts** - Grafikler ve istatistikler
+- **Lucide React** - Ikonlar
+- **date-fns** - Tarih islemleri
 
-## Learn More
+## Proje Yapisi
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+  app/           # Next.js sayfa ve rotalari
+  components/    # Yeniden kullanilabilir bilesenler
+    board/       # Kanban panosu bilesenleri
+    layout/      # Sayfa duzeni bilesenleri
+    ui/          # Genel arayuz bilesenleri
+  lib/           # Yardimci fonksiyonlar ve yapilandirmalar
+  stores/        # Zustand durum yoneticileri
+  types/         # TypeScript tip tanimlari
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Lisans
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT

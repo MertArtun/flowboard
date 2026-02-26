@@ -1,0 +1,9 @@
+{
+  "name": "FlowBoard",
+  "short_name": "FlowBoard",
+  "description": "Modern project management tool",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#6366F1"
+}
